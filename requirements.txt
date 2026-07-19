@@ -1,0 +1,17 @@
+# Synthetic study (src/synthetic) + language-model study (src/language_model)
+numpy
+matplotlib
+POT                 # optimal transport (Sinkhorn, unbalanced)
+jax[cpu]            # from-scratch transformer (CPU is fine)
+optax
+
+# Real-model version (src/real_llm) — for the Colab notebook / run_soo_real.py
+# (Colab has torch preinstalled; listed here for local/other environments)
+torch
+transformers
+peft
+geomloss            # debiased (un)balanced Sinkhorn divergence for the loss
+accelerate
+datasets            # optional: ToMi / BigToM / FANToM benchmarks
+regex               # for the pure-JAX GPT-2 BPE tokenizer
+safetensors         # for loading GPT-2 weights without torch
